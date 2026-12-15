@@ -258,6 +258,7 @@ PRODUCT_PACKAGE_OVERLAYS += \
 PRODUCT_PACKAGES += \
     AndroidBlackThemeOverlay \
     CustomFontPixelLauncherOverlay \
+    LinkOSPixelServicesOverlay \
     DocumentsUIOverlay \
     NetworkStackOverlay
 
